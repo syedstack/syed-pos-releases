@@ -12,7 +12,7 @@ Official desktop installer distribution hub, release changelog, and cryptographi
 - **Direct Download Page (Windows & Linux):** https://pos.syedstack.com/en/download
 - **30-Day Free Trial (No Credit Card Required):** https://pos.syedstack.com/en/signup
 - **Pricing & Regional Plans (PKR · SAR · AED · USD):** https://pos.syedstack.com/en/pricing
-- **All Public Releases & Changelog:** https://github.com/zuhairahmadd64/syed-pos-releases/releases
+- **All Public Releases & Changelog:** https://github.com/syedstack/syed-pos-releases/releases
 
 ---
 
